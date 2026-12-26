@@ -205,9 +205,9 @@ thead th { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; co
 .site-footer .wrap { padding-top: 18px; padding-bottom: 26px; display: flex; justify-content: space-between; gap: 18px; flex-wrap: wrap; color: var(--muted); font-size: 12.5px; }
 .site-footer .copyright { font-weight: 650; color: var(--ink); }
 .site-footer .wrap { justify-content: center; }
-.footer-logo { height: 36px; width: auto; max-width: 100%; }
-.footer-brand { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; }
-.footer-year { font-size: 11px; color: var(--muted); letter-spacing: .08em; line-height: 1.2; }
+.footer-logo { height: 42px; width: auto; max-width: 100%; }
+.footer-brand { display: inline-flex; flex-direction: column; align-items: center; gap: 3px; }
+.footer-year { font-family: 'Segoe UI', Arial, sans-serif; font-size: 10px; font-weight: 600; color: #ffffff; letter-spacing: .18em; line-height: 1.2; }
 
 @media (max-width: 860px) {
   .grid2, .grid3, .form-grid { grid-template-columns: 1fr; }
