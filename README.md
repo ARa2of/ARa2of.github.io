@@ -1,69 +1,42 @@
-# [Start Bootstrap - Stylish Portfolio](https://startbootstrap.com/themes/stylish-portfolio/)
+# Ahmed A.Raouf Mohamed — Personal Website
 
-[Stylish Portfolio](https://startbootstrap.com/themes/stylish-portfolio/) is a responsive, one page portfolio theme for [Bootstrap](https://getbootstrap.com/) created by [Start Bootstrap](https://startbootstrap.com/). The theme features multiple content sections with an off canvas navigation menu.
+Personal website of **Ahmed A.Raouf Mohamed** (PhD, CEng, PMP®, MSc, BSc(Hons), MIET):
+electrical distribution networks, renewable energy and energy-storage integration.
+Live at <https://www.aaraoufm.com/> (GitHub Pages, served from the `master` branch; see `CNAME`).
 
-## Preview
+## Structure
 
-[![Stylish Portfolio Preview](https://startbootstrap.com/assets/img/screenshots/themes/stylish-portfolio.png)](https://startbootstrap.github.io/startbootstrap-stylish-portfolio/)
+| File | Purpose |
+|---|---|
+| `index.html` | The whole homepage — About, Tools, Projects, Publications, Presentations, Awards, Industrial Engagement, Contact. |
+| `style.css` | Twilight Volt design system (Ahmed A.Raouf Mohamed template V2.0) + site-specific styles. |
+| `img/` | Profile photo and contact icons referenced by the homepage. |
+| `raouf-4-week-program.html` | Unlinked personal page — intentionally **not** linked from the homepage. |
+| `img/CV.pdf`, `img/List of courses_AM.pdf`, `img/CPD-Activity-Log_AM.pdf` | Unlinked documents — intentionally **not** linked from the homepage. |
 
-**[View Live Preview](https://startbootstrap.github.io/startbootstrap-stylish-portfolio/)**
+## Tools featured
 
-## Status
+- **PV-BESS Analysis & Sizing Tool (PVBT) V2.0 (Beta)** — web tool:
+  <https://ara2of.github.io/PV-BESS-Analysis-Tool/> · source/Python package:
+  <https://github.com/ARa2of/PV-BESS-Analysis-Tool> (`pip install --pre pvbess`).
+  Please cite Mohamed et al., *IEEE Transactions on Energy Conversion*, 2021,
+  doi:10.1109/TEC.2021.3107103.
+- **Residential Battery Management Tool (RBMT)** —
+  <https://github.com/ARa2of/Behind-the-Meter-BESS-Management-Strategies->
+- **London household profiles dataset** (IEEE DataPort) — linked from the homepage.
 
-[![GitHub license](https://img.shields.io/badge/license-MIT-blue.svg)](https://raw.githubusercontent.com/StartBootstrap/startbootstrap-stylish-portfolio/master/LICENSE)
-[![npm version](https://img.shields.io/npm/v/startbootstrap-stylish-portfolio.svg)](https://www.npmjs.com/package/startbootstrap-stylish-portfolio)
-[![Build Status](https://travis-ci.org/StartBootstrap/startbootstrap-stylish-portfolio.svg?branch=master)](https://travis-ci.org/StartBootstrap/startbootstrap-stylish-portfolio)
-[![dependencies Status](https://david-dm.org/StartBootstrap/startbootstrap-stylish-portfolio/status.svg)](https://david-dm.org/StartBootstrap/startbootstrap-stylish-portfolio)
-[![devDependencies Status](https://david-dm.org/StartBootstrap/startbootstrap-stylish-portfolio/dev-status.svg)](https://david-dm.org/StartBootstrap/startbootstrap-stylish-portfolio?type=dev)
+## Local preview
 
-## Download and Installation
+```powershell
+python -m http.server 8000
+# then open http://127.0.0.1:8000/
+```
 
-To begin using this template, choose one of the following options to get started:
+## Editing notes
 
-* [Download the latest release on Start Bootstrap](https://startbootstrap.com/themes/stylish-portfolio/)
-* Install via npm: `npm i startbootstrap-stylish-portfolio`
-* Clone the repo: `git clone https://github.com/StartBootstrap/startbootstrap-stylish-portfolio.git`
-* [Fork, Clone, or Download on GitHub](https://github.com/StartBootstrap/startbootstrap-stylish-portfolio)
-
-## Usage
-
-### Basic Usage
-
-After downloading, simply edit the HTML and CSS files included with the template in your favorite text editor to make changes. These are the only files you need to worry about, you can ignore everything else! To preview the changes you make to the code, you can open the `index.html` file in your web browser.
-
-### Advanced Usage
-
-After installation, run `npm install` and then run `npm start` which will open up a preview of the template in your default browser, watch for changes to core template files, and live reload the browser when changes are saved. You can view the `gulpfile.js` to see which tasks are included with the dev environment.
-
-#### Gulp Tasks
-
-* `gulp` the default task that builds everything
-* `gulp watch` browserSync opens the project in your default browser and live reloads when changes are made
-* `gulp css` compiles SCSS files into CSS and minifies the compiled CSS
-* `gulp js` minifies the themes JS file
-* `gulp vendor` copies dependencies from node_modules to the vendor directory
-
-You must have npm installed globally in order to use this build environment.
-
-## Bugs and Issues
-
-Have a bug or an issue with this template? [Open a new issue](https://github.com/StartBootstrap/startbootstrap-stylish-portfolio/issues) here on GitHub or leave a comment on the [template overview page at Start Bootstrap](https://startbootstrap.com/themes/stylish-portfolio/).
-
-## About
-
-Start Bootstrap is an open source library of free Bootstrap templates and themes. All of the free templates and themes on Start Bootstrap are released under the MIT license, which means you can use them for any purpose, even for commercial projects.
-
-* <https://startbootstrap.com>
-* <https://twitter.com/SBootstrap>
-
-Start Bootstrap was created by and is maintained by **[David Miller](http://davidmiller.io/)**.
-
-* <http://davidmiller.io>
-* <https://twitter.com/davidmillerskt>
-* <https://github.com/davidtmiller>
-
-Start Bootstrap is based on the [Bootstrap](https://getbootstrap.com/) framework created by [Mark Otto](https://twitter.com/mdo) and [Jacob Thorton](https://twitter.com/fat).
-
-## Copyright and License
-
-Copyright 2013-2020 Start Bootstrap LLC. Code released under the [MIT](https://github.com/StartBootstrap/startbootstrap-stylish-portfolio/blob/gh-pages/LICENSE) license.
+- Restyle only via `style.css` tokens from the Ahmed design template
+  (dark charcoal canvas `#12151A`, volt-green primary actions, solar-orange signature,
+  Manrope/Inter, mono labels, white working surfaces).
+- Wordmark is **Ahmed A.Raouf Mohamed** (no space in “A.Raouf”, solar-orange dot).
+- Keep section anchors lowercase-hyphen (`#about`, `#tools`, `#publications`, …).
+- Before pushing, check internal links and that unlinked files above stay unlinked.
