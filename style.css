@@ -240,7 +240,8 @@ section.block[id] { scroll-margin-top: 92px; }
 .hero h1 { font-size: clamp(20px, 7.3vw, 89px); max-width: none; white-space: nowrap; }
 .hero .wrap { container-type: inline-size; }
 @supports (font-size: 1cqw) { .hero h1 { font-size: clamp(20px, 7.5cqw, 89px); } }
-.credentials { font-family: ui-monospace, Consolas, monospace; font-size: clamp(14px, 1.6vw, 18px); font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--solar); margin: 0 0 12px; position: relative; z-index: 1; }
+.credentials { font-family: ui-monospace, Consolas, monospace; font-size: clamp(14px, 1.6vw, 18px); font-weight: 700; letter-spacing: .06em; text-transform: none; color: var(--solar); margin: 0 0 12px; position: relative; z-index: 1; }
+.profile-card figcaption { text-transform: none; letter-spacing: .03em; }
 .manifesto { padding: 26px 16px 20px; }
 /* Landing: the dark opening section fills exactly one viewport (header excluded) */
 .landing { min-height: calc(100vh - 78px); display: flex; flex-direction: column; }
