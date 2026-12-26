@@ -211,8 +211,8 @@ thead th { font-size: 11px; letter-spacing: .08em; text-transform: uppercase; co
   .wrap { padding: 0 18px; }
   .btn { min-height: 44px; }
   .site-header .wrap { flex-direction: column; align-items: flex-start; gap: 6px; padding-top: 8px; padding-bottom: 8px; }
-  nav.main-nav { width: 100%; flex-wrap: nowrap; gap: 0; }
-  nav.main-nav a { flex: 1 1 auto; min-width: 0; text-align: center; padding: 5px 2px; font-size: clamp(9px, 2.6vw, 11px); white-space: nowrap; }
+  nav.main-nav { width: 100%; flex-wrap: nowrap; gap: 2px; display: grid; grid-template-columns: repeat(6, 1fr); }
+  nav.main-nav a { text-align: center; padding: 4px 1px; font-size: clamp(8.5px, 2.4vw, 10.5px); white-space: nowrap; border: 1px solid var(--hairline); border-radius: 6px; }
   .tagline-extra { display: none; }
   .latest-ribbon { font-size: 13px; padding: 8px 0; }
   .latest-ribbon-track p { padding-right: 32px; }
